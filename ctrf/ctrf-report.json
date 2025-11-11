@@ -1,0 +1,401 @@
+{
+  "results": {
+    "tool": {
+      "name": "playwright"
+    },
+    "summary": {
+      "tests": 9,
+      "passed": 0,
+      "failed": 9,
+      "pending": 0,
+      "skipped": 0,
+      "other": 0,
+      "start": 1762822257070,
+      "stop": 1762822292914,
+      "suites": 0
+    },
+    "tests": [
+      {
+        "name": "SEARCH_01 - Search by exact username",
+        "status": "failed",
+        "duration": 17089,
+        "start": 1762822257,
+        "stop": 1762822274,
+        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n",
+        "trace": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n\n    at LoginPage.login (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/pages/LoginPage.ts:33:29)\n    at Object.authenticatedPage (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/fixture/fixture.ts:33:5)",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Admin.spec.ts",
+        "retries": 0,
+        "flaky": false,
+        "steps": [],
+        "suite": "chromium > ui/Admin.spec.ts > Data-driven: Employee Search Feature",
+        "attachments": [
+          {
+            "name": "screenshot",
+            "contentType": "image/png",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Admin-Data-driven-Emplo-f4c6a----Search-by-exact-username-chromium/test-failed-1.png"
+          },
+          {
+            "name": "_error-context-0",
+            "contentType": "text/markdown",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Admin-Data-driven-Emplo-f4c6a----Search-by-exact-username-chromium/error-context.md"
+          },
+          {
+            "name": "trace",
+            "contentType": "application/zip",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Admin-Data-driven-Emplo-f4c6a----Search-by-exact-username-chromium/trace.zip"
+          }
+        ],
+        "stdout": [],
+        "stderr": [],
+        "extra": {
+          "annotations": []
+        }
+      },
+      {
+        "name": "SEARCH_02 - Search by invalid username",
+        "status": "failed",
+        "duration": 17089,
+        "start": 1762822257,
+        "stop": 1762822274,
+        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n",
+        "trace": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n\n    at LoginPage.login (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/pages/LoginPage.ts:33:29)\n    at Object.authenticatedPage (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/fixture/fixture.ts:33:5)",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Admin.spec.ts",
+        "retries": 0,
+        "flaky": false,
+        "steps": [],
+        "suite": "chromium > ui/Admin.spec.ts > Data-driven: Employee Search Feature",
+        "attachments": [
+          {
+            "name": "screenshot",
+            "contentType": "image/png",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Admin-Data-driven-Emplo-90088--Search-by-invalid-username-chromium/test-failed-1.png"
+          },
+          {
+            "name": "_error-context-0",
+            "contentType": "text/markdown",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Admin-Data-driven-Emplo-90088--Search-by-invalid-username-chromium/error-context.md"
+          },
+          {
+            "name": "trace",
+            "contentType": "application/zip",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Admin-Data-driven-Emplo-90088--Search-by-invalid-username-chromium/trace.zip"
+          }
+        ],
+        "stdout": [],
+        "stderr": [],
+        "extra": {
+          "annotations": []
+        }
+      },
+      {
+        "name": "SEARCH_04 - Search with special characters",
+        "status": "failed",
+        "duration": 17227,
+        "start": 1762822257,
+        "stop": 1762822274,
+        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n",
+        "trace": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n\n    at LoginPage.login (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/pages/LoginPage.ts:33:29)\n    at Object.authenticatedPage (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/fixture/fixture.ts:33:5)",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Admin.spec.ts",
+        "retries": 0,
+        "flaky": false,
+        "steps": [],
+        "suite": "chromium > ui/Admin.spec.ts > Data-driven: Employee Search Feature",
+        "attachments": [
+          {
+            "name": "screenshot",
+            "contentType": "image/png",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Admin-Data-driven-Emplo-00adc-rch-with-special-characters-chromium/test-failed-1.png"
+          },
+          {
+            "name": "_error-context-0",
+            "contentType": "text/markdown",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Admin-Data-driven-Emplo-00adc-rch-with-special-characters-chromium/error-context.md"
+          },
+          {
+            "name": "trace",
+            "contentType": "application/zip",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Admin-Data-driven-Emplo-00adc-rch-with-special-characters-chromium/trace.zip"
+          }
+        ],
+        "stdout": [],
+        "stderr": [],
+        "extra": {
+          "annotations": []
+        }
+      },
+      {
+        "name": "Verify that login successfull with admin role",
+        "status": "failed",
+        "duration": 17091,
+        "start": 1762822257,
+        "stop": 1762822274,
+        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n",
+        "trace": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n\n    at LoginPage.login (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/pages/LoginPage.ts:33:29)\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:16:13\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:13:9",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts",
+        "retries": 0,
+        "flaky": false,
+        "steps": [
+          {
+            "name": "Login by admin",
+            "status": "failed"
+          }
+        ],
+        "suite": "chromium > ui/Login.spec.ts > Test suite for login",
+        "attachments": [
+          {
+            "name": "screenshot",
+            "contentType": "image/png",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-fcfcf-successfull-with-admin-role-chromium/test-failed-1.png"
+          },
+          {
+            "name": "_error-context-0",
+            "contentType": "text/markdown",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-fcfcf-successfull-with-admin-role-chromium/error-context.md"
+          },
+          {
+            "name": "trace",
+            "contentType": "application/zip",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-fcfcf-successfull-with-admin-role-chromium/trace.zip"
+          }
+        ],
+        "stdout": [],
+        "stderr": [],
+        "extra": {
+          "annotations": []
+        }
+      },
+      {
+        "name": "LOGIN_04 - Login with invalid password",
+        "status": "failed",
+        "duration": 17117,
+        "start": 1762822257,
+        "stop": 1762822274,
+        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n",
+        "trace": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n\n    at LoginPage.login (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/pages/LoginPage.ts:33:29)\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:34:21\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:31:17",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts",
+        "retries": 0,
+        "flaky": false,
+        "steps": [
+          {
+            "name": "Enter user name, password and click on Login button",
+            "status": "failed"
+          }
+        ],
+        "suite": "chromium > ui/Login.spec.ts > Test suite for login",
+        "attachments": [
+          {
+            "name": "screenshot",
+            "contentType": "image/png",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-2e35b-Login-with-invalid-password-chromium/test-failed-1.png"
+          },
+          {
+            "name": "_error-context-0",
+            "contentType": "text/markdown",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-2e35b-Login-with-invalid-password-chromium/error-context.md"
+          },
+          {
+            "name": "trace",
+            "contentType": "application/zip",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-2e35b-Login-with-invalid-password-chromium/trace.zip"
+          }
+        ],
+        "stdout": [],
+        "stderr": [],
+        "extra": {
+          "annotations": []
+        }
+      },
+      {
+        "name": "LOGIN_05 - Login with invalid username",
+        "status": "failed",
+        "duration": 17008,
+        "start": 1762822275,
+        "stop": 1762822292,
+        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n",
+        "trace": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n\n    at LoginPage.login (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/pages/LoginPage.ts:33:29)\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:34:21\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:31:17",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts",
+        "retries": 0,
+        "flaky": false,
+        "steps": [
+          {
+            "name": "Enter user name, password and click on Login button",
+            "status": "failed"
+          }
+        ],
+        "suite": "chromium > ui/Login.spec.ts > Test suite for login",
+        "attachments": [
+          {
+            "name": "screenshot",
+            "contentType": "image/png",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-b6ff8-Login-with-invalid-username-chromium/test-failed-1.png"
+          },
+          {
+            "name": "_error-context-0",
+            "contentType": "text/markdown",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-b6ff8-Login-with-invalid-username-chromium/error-context.md"
+          },
+          {
+            "name": "trace",
+            "contentType": "application/zip",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-b6ff8-Login-with-invalid-username-chromium/trace.zip"
+          }
+        ],
+        "stdout": [],
+        "stderr": [],
+        "extra": {
+          "annotations": []
+        }
+      },
+      {
+        "name": "LOGIN_06 - Login with empty username",
+        "status": "failed",
+        "duration": 16950,
+        "start": 1762822275,
+        "stop": 1762822292,
+        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n",
+        "trace": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n\n    at LoginPage.login (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/pages/LoginPage.ts:33:29)\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:34:21\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:31:17",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts",
+        "retries": 0,
+        "flaky": false,
+        "steps": [
+          {
+            "name": "Enter user name, password and click on Login button",
+            "status": "failed"
+          }
+        ],
+        "suite": "chromium > ui/Login.spec.ts > Test suite for login",
+        "attachments": [
+          {
+            "name": "screenshot",
+            "contentType": "image/png",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-4f267---Login-with-empty-username-chromium/test-failed-1.png"
+          },
+          {
+            "name": "_error-context-0",
+            "contentType": "text/markdown",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-4f267---Login-with-empty-username-chromium/error-context.md"
+          },
+          {
+            "name": "trace",
+            "contentType": "application/zip",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-4f267---Login-with-empty-username-chromium/trace.zip"
+          }
+        ],
+        "stdout": [],
+        "stderr": [],
+        "extra": {
+          "annotations": []
+        }
+      },
+      {
+        "name": "LOGIN_07 - Login with empty password",
+        "status": "failed",
+        "duration": 17118,
+        "start": 1762822275,
+        "stop": 1762822292,
+        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n",
+        "trace": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n\n    at LoginPage.login (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/pages/LoginPage.ts:33:29)\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:34:21\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:31:17",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts",
+        "retries": 0,
+        "flaky": false,
+        "steps": [
+          {
+            "name": "Enter user name, password and click on Login button",
+            "status": "failed"
+          }
+        ],
+        "suite": "chromium > ui/Login.spec.ts > Test suite for login",
+        "attachments": [
+          {
+            "name": "screenshot",
+            "contentType": "image/png",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-2b8c8---Login-with-empty-password-chromium/test-failed-1.png"
+          },
+          {
+            "name": "_error-context-0",
+            "contentType": "text/markdown",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-2b8c8---Login-with-empty-password-chromium/error-context.md"
+          },
+          {
+            "name": "trace",
+            "contentType": "application/zip",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-2b8c8---Login-with-empty-password-chromium/trace.zip"
+          }
+        ],
+        "stdout": [],
+        "stderr": [],
+        "extra": {
+          "annotations": []
+        }
+      },
+      {
+        "name": "LOGIN_08 - Login with both username and password empty",
+        "status": "failed",
+        "duration": 17042,
+        "start": 1762822275,
+        "stop": 1762822292,
+        "message": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n",
+        "trace": "TimeoutError: locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Username' }) to be visible\u001b[22m\n\n    at LoginPage.login (/Users/vietlq/Documents/felixLeAssignment/TestAssignment/src/pages/LoginPage.ts:33:29)\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:34:21\n    at /Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts:31:17",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/tests/ui/Login.spec.ts",
+        "retries": 0,
+        "flaky": false,
+        "steps": [
+          {
+            "name": "Enter user name, password and click on Login button",
+            "status": "failed"
+          }
+        ],
+        "suite": "chromium > ui/Login.spec.ts > Test suite for login",
+        "attachments": [
+          {
+            "name": "screenshot",
+            "contentType": "image/png",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-73579-username-and-password-empty-chromium/test-failed-1.png"
+          },
+          {
+            "name": "_error-context-0",
+            "contentType": "text/markdown",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-73579-username-and-password-empty-chromium/error-context.md"
+          },
+          {
+            "name": "trace",
+            "contentType": "application/zip",
+            "path": "/Users/vietlq/Documents/felixLeAssignment/TestAssignment/test-results/ui-Login-Test-suite-for-lo-73579-username-and-password-empty-chromium/trace.zip"
+          }
+        ],
+        "stdout": [],
+        "stderr": [],
+        "extra": {
+          "annotations": []
+        }
+      }
+    ]
+  }
+}

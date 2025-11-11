@@ -1,0 +1,56 @@
+name: Playwright Tests
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  schedule:
+    - cron: "50 0 * * *"
+
+jobs:
+  test:
+    name: Run Playwright Tests
+    timeout-minutes: 60
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+    - uses: actions/checkout@v4
+    
+    - uses: actions/setup-node@v4
+      with:
+        node-version: lts/*
+    
+    - name: Install dependencies
+      run: |
+        npm ci
+        npx playwright install --with-deps ${{ matrix.browser }}
+    
+    - name: Run tests
+      env:
+        test_env: dev
+      run: |
+        if [ "${{ github.event_name }}" == "pull_request" ]; then
+          npm run test:dev -- --project=${{ matrix.browser }} --grep @smoke
+        elif [ "${{ github.event_name }}" == "schedule" ]; then
+          npm run test:dev -- --project=${{ matrix.browser }} --grep @regression
+        else
+          npm run test:dev -- --project=${{ matrix.browser }}
+        fi
+    
+    - name: Publish Test Summary
+      run: npx github-actions-ctrf ctrf/ctrf-report.json
+      if: always()
+    
+    - name: Upload Test Reports
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: test-results-${{ matrix.browser }}-${{ github.run_number }}
+        path: |
+          playwright-report/
+          ctrf/
+        retention-days: 7
